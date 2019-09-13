@@ -6,3 +6,7 @@
   - `blink`: a bool which is `true` by default, when `false` the cursor will not blink
   - `blinkAnimationDuration`: the `animation-duration` of the `css` `animation` property of the cursor
   - All other props will be spread to the root element which is a `span`
+
+## Example
+
+See [example](https://github.com/typekev/react-mk/wiki#example).
